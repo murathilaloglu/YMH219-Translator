@@ -8,6 +8,8 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <RootNamespace>YMH219Translator</RootNamespace>
     <AssemblyName>YMH219Translator</AssemblyName>
+    <!-- .NET 8 yoksa makinedeki daha yeni .NET sürümüyle (9, 10...) çalışsın -->
+    <RollForward>LatestMajor</RollForward>
   </PropertyGroup>
 
   <ItemGroup>

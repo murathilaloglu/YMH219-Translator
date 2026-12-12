@@ -44,7 +44,7 @@ GET https://api.mymemory.translated.net/get?q=Hello&langpair=en|tr
 
 ## Kurulum ve Çalıştırma
 
-**Gereksinimler:** Windows 10/11, Visual Studio 2022 (".NET masaüstü geliştirme" iş yükü) veya .NET 8 SDK, internet bağlantısı.
+**Gereksinimler:** Windows 10/11, Visual Studio 2022+ (".NET masaüstü geliştirme" iş yükü) veya .NET 8 ya da daha yeni bir SDK, internet bağlantısı. (`RollForward=LatestMajor` sayesinde .NET 8 kurulu değilse yeni sürümlerle de çalışır.)
 
 **Visual Studio ile:**
 1. Depoyu klonlayın: `git clone https://github.com/murathilaloglu/YMH219-Translator.git`
